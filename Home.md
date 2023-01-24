@@ -1,5 +1,20 @@
 random notes of links / topics
 
+## Tech Org
+
+- The Optical Internetworking Forum (OIF) https://www.oiforum.com/
+- Optica (OSA) https://www.optica.org/
+  - OFC conference https://www.ofcconference.org/
+- x
+
+## IPU/DPU/SmartNIC
+
+- MangoBoost: https://mangoboost.io/
+  -  MangoBoost Data Processing Unit (DPU), MangoBoost SDK
+- Intel
+- NVIDIA (Mellanox)
+- AMD
+
 ## Engineer's BLOG
 
 - IIJ https://eng-blog.iij.ad.jp

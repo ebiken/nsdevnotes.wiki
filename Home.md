@@ -15,6 +15,11 @@ random notes of links / topics
 - NVIDIA (Mellanox)
 - AMD
 
+## Workflow Engine
+
+- https://github.com/dapr/dapr
+- Camunda BPMN https://camunda.com/
+
 ## Engineer's BLOG
 
 - IIJ https://eng-blog.iij.ad.jp

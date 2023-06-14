@@ -37,3 +37,7 @@ random notes of links / topics
 - redis
 - memcached
 - [Dragonfly](https://github.com/dragonflydb/dragonfly)
+
+## 定点観測
+
+- [Stack Overflow Developer Survey](https://insights.stackoverflow.com/survey)
